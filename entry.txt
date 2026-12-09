@@ -1,0 +1,1 @@
+Add a 7-day streak badge to AgentQuest that mints only after 7 consecutive daily check-ins, with the streak count shown on each profile, so users check in every day to keep the streak alive and earn the badge.
